@@ -1,1 +1,18 @@
 /application files/techmax.zip
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform local working directories
+.terraform/
+
+# Terraform variable definition files
+*.tfvars
+*.tfvars.json
+
+# Terraform saved plans
+*.tfplan
+
+# Temporary Terraform state lock information
+.terraform.tfstate.lock.info
