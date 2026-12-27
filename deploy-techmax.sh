@@ -1,4 +1,5 @@
 #!/bin/bash
+fi
 
 # Create environment variables
 export S3_URI=""
